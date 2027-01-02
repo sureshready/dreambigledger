@@ -1,0 +1,45 @@
+{
+ "approved": true,
+ "sources": [
+  "https://encyclopedia.com/books/politics-and-business-magazines/sony-corporation",
+  "https://eb.com/money/Sony"
+ ],
+ "caption": "The first idea burned the rice. What is your second idea?\n\n#businessstories #entrepreneur #motivation",
+ "slides": [
+  {
+   "title": "It began with *rice*",
+   "body": "Sony's early cooker was a flop.",
+   "image_prompt": "a steaming bowl of rice in a simple 1940s Japanese kitchen"
+  },
+  {
+   "title": "After the *war*",
+   "body": "In 1945 Masaru Ibuka started a small workshop in a damaged Tokyo.",
+   "image_prompt": "a small repair workshop in 1945 Tokyo with radio parts"
+  },
+  {
+   "title": "A *cooker*",
+   "body": "The team built an electric rice cooker from a wooden tub.",
+   "image_prompt": "a wooden tub rice cooker prototype on a workbench"
+  },
+  {
+   "title": "It *failed*",
+   "body": "The rice often came out undercooked or overcooked.",
+   "image_prompt": "a disappointed engineer lifting the lid of a wooden tub"
+  },
+  {
+   "title": "They *moved on*",
+   "body": "By 1950 they had made Japan's first tape recorder.",
+   "image_prompt": "a vintage reel to reel tape recorder on a desk"
+  },
+  {
+   "title": "Then *radios*",
+   "body": "Transistor radios became their first huge success.",
+   "image_prompt": "a person holding a small plain 1950s transistor radio"
+  },
+  {
+   "title": "Your *lesson*",
+   "body": "Your first product need not be your best. Keep building.",
+   "image_prompt": "a tired but determined person working late under a desk lamp"
+  }
+ ]
+}

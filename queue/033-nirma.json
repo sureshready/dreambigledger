@@ -1,0 +1,45 @@
+{
+ "approved": true,
+ "sources": [
+  "https://www.business-standard.com/article/economy-policy/inventor-of-low-cost-detergents-110080400121_1.html",
+  "https://www.Wikipedia.org/wiki/Karsanbhai_Patel"
+ ],
+ "caption": "Started beside a day job. What could you begin this weekend?\n\n#businessstories #entrepreneur #motivation",
+ "slides": [
+  {
+   "title": "Sold from a *bicycle*",
+   "body": "The backyard detergent that took on a giant.",
+   "image_prompt": "a man cycling through an Indian neighbourhood in the 1970s"
+  },
+  {
+   "title": "A *chemist*",
+   "body": "In 1969 Karsanbhai Patel made detergent powder at home in Ahmedabad.",
+   "image_prompt": "a man mixing powder in a simple Indian backyard, 1970s"
+  },
+  {
+   "title": "Door to *door*",
+   "body": "He sold packets on his bicycle while keeping his day job.",
+   "image_prompt": "a man with a bicycle handing a plain packet to a homemaker, 1970s India"
+  },
+  {
+   "title": "A low *price*",
+   "body": "About ₹3 a kilo, when a leading brand cost ₹13.",
+   "image_prompt": "a 1970s Indian neighbourhood shop with plain packets"
+  },
+  {
+   "title": "A *promise*",
+   "body": "He offered money back if buyers were not happy.",
+   "image_prompt": "a friendly handshake at a doorstep in 1970s India"
+  },
+  {
+   "title": "A *household* name",
+   "body": "Nirma, named after his daughter, became one of India's best-known brands.",
+   "image_prompt": "a 1980s Indian washing area with bright clean clothes drying"
+  },
+  {
+   "title": "Your *lesson*",
+   "body": "Serve people the big brands overlook.",
+   "image_prompt": "a shopkeeper arranging goods in a small neighbourhood store"
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "approved": true,
+ "sources": [
+  "https://www.nbcmiami.com/news/business/money-report/jensen-huang-started-his-2-trillion-company-nvidia-at-a-dennys-breakfast-booth/3302554",
+  "https://www.bgr.com/2216198/nvidia-5-million-investment-sega/"
+ ],
+ "caption": "Six months to turn it around. What would you do first?\n\n#businessstories #entrepreneur #motivation",
+ "slides": [
+  {
+   "title": "A *diner* table",
+   "body": "How a struggling chip maker survived.",
+   "image_prompt": "three engineers talking over coffee in a 1990s diner booth"
+  },
+  {
+   "title": "*1993*",
+   "body": "Jensen Huang and two friends planned Nvidia at a Denny's.",
+   "image_prompt": "a 1990s roadside diner at night with warm lights"
+  },
+  {
+   "title": "A *flop*",
+   "body": "Their first chip, the NV1, failed in the market.",
+   "image_prompt": "a 1990s engineer examining a circuit board with a worried look"
+  },
+  {
+   "title": "Near the *edge*",
+   "body": "The company came close to going broke.",
+   "image_prompt": "a tired but determined person working late under a desk lamp"
+  },
+  {
+   "title": "A *lifeline*",
+   "body": "Sega still backed them, buying about six months.",
+   "image_prompt": "two business people shaking hands in a 1990s office"
+  },
+  {
+   "title": "The *comeback*",
+   "body": "The RIVA 128 chip in 1997 sold a million units in four months.",
+   "image_prompt": "close up of a glowing computer circuit board"
+  },
+  {
+   "title": "Your *lesson*",
+   "body": "Admit the miss early, then use the time left to fix it.",
+   "image_prompt": "a person climbing a long stone staircase in morning light"
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "approved": true,
+ "sources": [
+  "https://www.wikipedia.org/wiki/Nokia",
+  "https://finland.fi/business-innovation/nokias-tradition-of-adaptability/"
+ ],
+ "caption": "Paper, boots, then phones. What could your next chapter be?\n\n#businessstories #entrepreneur #motivation",
+ "slides": [
+  {
+   "title": "From *paper* to phones",
+   "body": "The company that kept changing what it made.",
+   "image_prompt": "a riverside wood mill in Finland in the 1800s"
+  },
+  {
+   "title": "A *pulp mill*",
+   "body": "Nokia began in 1865 as a wood pulp mill in Tampere, Finland.",
+   "image_prompt": "an 1860s paper mill beside rushing rapids"
+  },
+  {
+   "title": "*Rubber boots*",
+   "body": "Linked businesses later made boots, tyres and cables.",
+   "image_prompt": "a row of black rubber boots in an old factory"
+  },
+  {
+   "title": "One *company*",
+   "body": "In 1967 three businesses merged into Nokia Corporation.",
+   "image_prompt": "a small group of adults working together around a table in a bright room"
+  },
+  {
+   "title": "A sharp *focus*",
+   "body": "In the 1990s it turned towards telecoms and mobile phones.",
+   "image_prompt": "a person holding a plain 1990s mobile phone on a snowy street"
+  },
+  {
+   "title": "World *number one*",
+   "body": "From 1998 it led the world in phone sales for about a decade.",
+   "image_prompt": "a crowd of commuters with plain early mobile phones"
+  },
+  {
+   "title": "Your *lesson*",
+   "body": "Change before you must, and keep changing after you win.",
+   "image_prompt": "a lone person walking along an open road at golden hour"
+  }
+ ]
+}

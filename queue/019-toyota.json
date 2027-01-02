@@ -1,0 +1,45 @@
+{
+ "approved": true,
+ "sources": [
+  "https://mag.toyota.co.uk/75-years-of-",
+  "https://global.toyota/en/company/trajectory-of-toyota/history/01/"
+ ],
+ "caption": "From cloth to cars. Which of your skills could travel somewhere new?\n\n#businessstories #entrepreneur #motivation",
+ "slides": [
+  {
+   "title": "Cars born from *looms*",
+   "body": "The weaving machines behind a car giant.",
+   "image_prompt": "a traditional Japanese wooden weaving loom in soft light"
+  },
+  {
+   "title": "An *inventor*",
+   "body": "Sakichi Toyoda built a name designing better looms.",
+   "image_prompt": "a Japanese inventor in the early 1900s adjusting a wooden loom"
+  },
+  {
+   "title": "A better *machine*",
+   "body": "His firm's automatic looms became a success.",
+   "image_prompt": "a 1920s textile factory with rows of looms"
+  },
+  {
+   "title": "A big *payment*",
+   "body": "In 1929 a British firm paid for rights to the loom design.",
+   "image_prompt": "two 1920s businessmen shaking hands in an office"
+  },
+  {
+   "title": "A new *bet*",
+   "body": "His son Kiichiro began developing cars inside the loom company.",
+   "image_prompt": "1930s engineers studying a car engine in a workshop"
+  },
+  {
+   "title": "*Toyota* starts",
+   "body": "Toyota Motor Co. became a separate company in 1937.",
+   "image_prompt": "a 1930s car assembly workshop in Japan"
+  },
+  {
+   "title": "Your *lesson*",
+   "body": "Use the money and skill from today's work to build tomorrow's.",
+   "image_prompt": "a craftsman's hands working carefully in a small workshop"
+  }
+ ]
+}

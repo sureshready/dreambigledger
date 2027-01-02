@@ -1,0 +1,45 @@
+{
+ "approved": true,
+ "sources": [
+  "https://yourstory.com/2021/03/zoho-completes-25-years-sridhar-vembu-reminisces/amp",
+  "https://entrepreneur.com/en-in/technology/the-man-behind-the-largest-software-product-company-in-india/380151"
+ ],
+ "caption": "Would you rather raise money, or earn it from customers?\n\n#businessstories #entrepreneur #motivation",
+ "slides": [
+  {
+   "title": "No *investors*",
+   "body": "The Indian software firm that funded itself.",
+   "image_prompt": "a modern small office surrounded by green paddy fields in Tamil Nadu"
+  },
+  {
+   "title": "*1996*",
+   "body": "Sridhar Vembu and others started AdventNet, later renamed Zoho.",
+   "image_prompt": "a small group of adults working together around a table in a bright room"
+  },
+  {
+   "title": "Their *own* money",
+   "body": "They grew by selling products, not by raising venture capital.",
+   "image_prompt": "a focused person working at a wooden desk by a window at sunrise"
+  },
+  {
+   "title": "Saying *no*",
+   "body": "Vembu became known for turning investors down.",
+   "image_prompt": "an Indian businessman politely declining across a meeting table"
+  },
+  {
+   "title": "A village *office*",
+   "body": "In 2011 a rural office opened near Tenkasi with six people.",
+   "image_prompt": "a small office in a south Indian village with people at computers"
+  },
+  {
+   "title": "A new *name*",
+   "body": "AdventNet had become Zoho Corporation in 2009.",
+   "image_prompt": "a person looking over a city from a rooftop at dawn"
+  },
+  {
+   "title": "Your *lesson*",
+   "body": "Revenue from real customers gives you freedom.",
+   "image_prompt": "two adults in serious friendly conversation at a cafe table"
+  }
+ ]
+}

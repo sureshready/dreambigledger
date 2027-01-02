@@ -1,0 +1,45 @@
+{
+ "approved": true,
+ "sources": [
+  "https://www.npr.org/2019/08/02/747660923/shopify-tobias-l-tke",
+  "https://signalvnoise.com/posts/2378-qa-with-tobias-ltke-of-shopify"
+ ],
+ "caption": "The side tool became the product. What have you built for yourself?\n\n#businessstories #entrepreneur #motivation",
+ "slides": [
+  {
+   "title": "The *store* was the clue",
+   "body": "A snowboard shop that became a software company.",
+   "image_prompt": "a snowboard leaning against a wall in a small cosy shop"
+  },
+  {
+   "title": "A *snowboard* shop",
+   "body": "In 2004 Tobias Lütke and partners wanted to sell boards online.",
+   "image_prompt": "a young man with a snowboard in a snowy Canadian street"
+  },
+  {
+   "title": "Poor *tools*",
+   "body": "The store software available felt clunky and costly.",
+   "image_prompt": "a frustrated person at an old computer"
+  },
+  {
+   "title": "He *built* his own",
+   "body": "He wrote new software for the shop, Snowdevil.",
+   "image_prompt": "a tired but determined person working late under a desk lamp"
+  },
+  {
+   "title": "Others *asked*",
+   "body": "Other merchants wanted to use it too.",
+   "image_prompt": "two shop owners looking at a laptop together"
+  },
+  {
+   "title": "*Shopify*",
+   "body": "The software launched as Shopify in 2006.",
+   "image_prompt": "a small group of adults working together around a table in a bright room"
+  },
+  {
+   "title": "Your *lesson*",
+   "body": "The tool you build for yourself may be the real business.",
+   "image_prompt": "a focused person working at a wooden desk by a window at sunrise"
+  }
+ ]
+}

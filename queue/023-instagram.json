@@ -1,0 +1,45 @@
+{
+ "approved": true,
+ "sources": [
+  "https://nzherald.co.nz/business/early-failures-were-seeds-of-instagrams-success/DADI6RJ2MS2O7V3MBEWLAWWK2I",
+  "https://www.inc.com/guadalupe-gonzalez/how-instagram-was-created-kevin-systrom-mike-krieger.html"
+ ],
+ "caption": "Less became more. What could you remove from your idea?\n\n#businessstories #entrepreneur #motivation",
+ "slides": [
+  {
+   "title": "They *cut* features",
+   "body": "The crowded app that became Instagram.",
+   "image_prompt": "a person photographing a sunset with a smartphone"
+  },
+  {
+   "title": "It was *Burbn*",
+   "body": "In 2010 Kevin Systrom built a check-in app called Burbn.",
+   "image_prompt": "a young developer coding on a laptop in a shared office"
+  },
+  {
+   "title": "Too *crowded*",
+   "body": "It did many things and did not take off.",
+   "image_prompt": "a tired person staring at a cluttered desk"
+  },
+  {
+   "title": "A *clue*",
+   "body": "Users mostly used it to share photos.",
+   "image_prompt": "friends taking a photo together at a cafe"
+  },
+  {
+   "title": "Keep one *thing*",
+   "body": "With Mike Krieger, he focused on simple photo sharing.",
+   "image_prompt": "a small group of adults working together around a table in a bright room"
+  },
+  {
+   "title": "*$1 billion*",
+   "body": "In 2012 Facebook agreed to buy Instagram.",
+   "image_prompt": "two people celebrating in a small startup office"
+  },
+  {
+   "title": "Your *lesson*",
+   "body": "See what people really use. Then do that one thing well.",
+   "image_prompt": "a person putting a phone face down on a table, calm room"
+  }
+ ]
+}

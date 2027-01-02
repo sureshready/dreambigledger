@@ -1,0 +1,46 @@
+{
+ "approved": true,
+ "sources": [
+  "https://www.lego.com/en-gb/history/articles/b-the-beginning-of-the-lego-group",
+  "https://lemelson.mit.edu/resources/ole-christiansen",
+  "https://www.history.com/news/the-disastrous-backstory-behind-the-invention-of-lego-bricks"
+ ],
+ "caption": "From wood shavings to bricks. Which setback changed your direction?\n\n#businessstories #entrepreneur #motivation",
+ "slides": [
+  {
+   "title": "Fire, crisis, *bricks*",
+   "body": "A carpenter's long road to one of the best-loved toys.",
+   "image_prompt": "colourful plain building blocks on a wooden table"
+  },
+  {
+   "title": "A hard *time*",
+   "body": "In the early 1930s, Danish carpenter Ole Kirk Kristiansen was short of work.",
+   "image_prompt": "a 1930s carpenter standing in a quiet workshop"
+  },
+  {
+   "title": "He made *toys*",
+   "body": "From 1932 he made wooden toys to keep the business alive.",
+   "image_prompt": "hand carved wooden pull toys on a workbench"
+  },
+  {
+   "title": "*Play well*",
+   "body": "The name LEGO comes from the Danish words leg godt.",
+   "image_prompt": "a wooden duck pull toy in warm window light"
+  },
+  {
+   "title": "He *rebuilt*",
+   "body": "In 1942 his factory burned down. He started again.",
+   "image_prompt": "a craftsman looking at the charred remains of a small workshop at dawn"
+  },
+  {
+   "title": "He tried *plastic*",
+   "body": "The firm bought a moulding machine and later focused on bricks.",
+   "image_prompt": "a 1950s plastic moulding machine with small coloured blocks"
+  },
+  {
+   "title": "Your *lesson*",
+   "body": "Setbacks can force a change that becomes your best work.",
+   "image_prompt": "a craftsman's hands working carefully in a small workshop"
+  }
+ ]
+}
